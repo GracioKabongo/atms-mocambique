@@ -1,0 +1,128 @@
+{
+  "historico": [
+    {
+      "id": "ATM001",
+      "dados": [
+        {"data": "2025-01-20", "uptime": 98.2, "incidentes": 0},
+        {"data": "2025-01-19", "uptime": 99.1, "incidentes": 0},
+        {"data": "2025-01-18", "uptime": 97.8, "incidentes": 1},
+        {"data": "2025-01-17", "uptime": 98.9, "incidentes": 0},
+        {"data": "2025-01-16", "uptime": 96.5, "incidentes": 2},
+        {"data": "2025-01-15", "uptime": 99.3, "incidentes": 0},
+        {"data": "2025-01-14", "uptime": 98.7, "incidentes": 0}
+      ]
+    },
+    {
+      "id": "ATM002",
+      "dados": [
+        {"data": "2025-01-20", "uptime": 82.1, "incidentes": 3},
+        {"data": "2025-01-19", "uptime": 85.7, "incidentes": 2},
+        {"data": "2025-01-18", "uptime": 89.2, "incidentes": 1},
+        {"data": "2025-01-17", "uptime": 87.4, "incidentes": 2},
+        {"data": "2025-01-16", "uptime": 84.8, "incidentes": 3},
+        {"data": "2025-01-15", "uptime": 86.9, "incidentes": 2},
+        {"data": "2025-01-14", "uptime": 83.5, "incidentes": 4}
+      ]
+    },
+    {
+      "id": "AG001",
+      "dados": [
+        {"data": "2025-01-20", "uptime": 99.5, "incidentes": 0},
+        {"data": "2025-01-19", "uptime": 99.8, "incidentes": 0},
+        {"data": "2025-01-18", "uptime": 98.9, "incidentes": 0},
+        {"data": "2025-01-17", "uptime": 99.2, "incidentes": 0},
+        {"data": "2025-01-16", "uptime": 99.7, "incidentes": 0},
+        {"data": "2025-01-15", "uptime": 98.8, "incidentes": 1},
+        {"data": "2025-01-14", "uptime": 99.4, "incidentes": 0}
+      ]
+    },
+    {
+      "id": "AG003",
+      "dados": [
+        {"data": "2025-01-20", "uptime": 85.3, "incidentes": 2},
+        {"data": "2025-01-19", "uptime": 89.7, "incidentes": 1},
+        {"data": "2025-01-18", "uptime": 91.2, "incidentes": 1},
+        {"data": "2025-01-17", "uptime": 87.8, "incidentes": 2},
+        {"data": "2025-01-16", "uptime": 88.9, "incidentes": 2},
+        {"data": "2025-01-15", "uptime": 90.4, "incidentes": 1},
+        {"data": "2025-01-14", "uptime": 86.7, "incidentes": 3}
+      ]
+    }
+  ],
+  "estatisticas_gerais": {
+    "total_equipamentos": 20,
+    "online": 14,
+    "offline": 4,
+    "manutencao": 2,
+    "uptime_medio": 92.8,
+    "incidentes_hoje": 8,
+    "tempo_medio_resolucao": "2.5 horas"
+  },
+  "estatisticas_por_banco": [
+    {
+      "banco": "Millennium BIM",
+      "total": 4,
+      "online": 3,
+      "offline": 0,
+      "manutencao": 1,
+      "uptime_medio": 95.8
+    },
+    {
+      "banco": "Standard Bank",
+      "total": 3,
+      "online": 2,
+      "offline": 1,
+      "manutencao": 0,
+      "uptime_medio": 92.2
+    },
+    {
+      "banco": "BCI",
+      "total": 2,
+      "online": 0,
+      "offline": 1,
+      "manutencao": 1,
+      "uptime_medio": 90.3
+    },
+    {
+      "banco": "FNB Moçambique",
+      "total": 2,
+      "online": 2,
+      "offline": 0,
+      "manutencao": 0,
+      "uptime_medio": 95.0
+    },
+    {
+      "banco": "Banco Terra",
+      "total": 2,
+      "online": 0,
+      "offline": 1,
+      "manutencao": 1,
+      "uptime_medio": 84.8
+    },
+    {
+      "banco": "Ecobank",
+      "total": 2,
+      "online": 2,
+      "offline": 0,
+      "manutencao": 0,
+      "uptime_medio": 92.8
+    },
+    {
+      "banco": "Absa Bank",
+      "total": 2,
+      "online": 2,
+      "offline": 0,
+      "manutencao": 0,
+      "uptime_medio": 96.8
+    },
+    {
+      "banco": "Banco Único",
+      "total": 2,
+      "online": 2,
+      "offline": 0,
+      "manutencao": 0,
+      "uptime_medio": 91.8
+    }
+  ]
+}
+
